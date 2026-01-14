@@ -1,0 +1,111 @@
+<div id="formContainer">
+  <h1>FORMULARIO ALTA</h1>
+  <form #formulario="ngForm" action="" (submit)="imprimir(formulario)">
+    <div class="inputs">
+      <label for="dni">DNI: </label>
+      <input
+        type="text"
+        name="dni"
+        id="dni"
+        [(ngModel)]="user.dni"
+        #dni="ngModel"
+        required
+        minlength="4"
+        validadorDni
+      />
+    </div>
+    @if (dni.invalid && (dni.dirty || dni.touched)) {
+    <div class="alert">
+      @if (dni.hasError('required')) {
+      <div>DNI is required.</div>
+      } @if (dni.hasError('minlength')) {
+      <div>DNI must be at least 4 characters long.</div>
+      } @if (dni.hasError('forbiddenName')) {
+      <div>DNI cannot be Bob.</div>
+      } @if(dni.hasError("dniInvalido")){
+      <div>DNI no valid.</div>
+      }
+    </div>
+    }
+
+    <div class="inputs">
+      <label for="nombre">Nombre: </label>
+      <input
+        type="text"
+        name="nombre"
+        id="nombre"
+        [(ngModel)]="user.nombre"
+        #nombre="ngModel"
+        required
+        minlength="4"
+      />
+    </div>
+    @if (nombre.invalid && (nombre.dirty || nombre.touched)) {
+    <div class="alert">
+      @if (nombre.hasError('required')) {
+      <div>Nombre is required.</div>
+      } @if (nombre.hasError('minlength')) {
+      <div>Nombre must be at least 4 characters long.</div>
+      } @if (nombre.hasError('forbiddenName')) {
+      <div>Nombre cannot be Bob.</div>
+      }
+    </div>
+    }
+
+    <div class="inputs">
+      <label for="apellidos">Apellidos: </label>
+      <input
+        type="text"
+        name="apellidos"
+        id="apellidos"
+        [(ngModel)]="user.apellidos"
+        #apellidos="ngModel"
+        required
+        minlength="4"
+      />
+    </div>
+    @if (apellidos.invalid && (apellidos.dirty || apellidos.touched)) {
+    <div class="alert">
+      @if (apellidos.hasError('required')) {
+      <div>Apellidos is required.</div>
+      } @if (apellidos.hasError('minlength')) {
+      <div>Apellidos must be at least 4 characters long.</div>
+      } @if (apellidos.hasError('forbiddenName')) {
+      <div>Apellidos cannot be Bob.</div>
+      }
+    </div>
+    }
+
+    <div class="inputs">
+      <label for="direccion">Dirección: </label>
+      <input
+        type="text"
+        name="direccion"
+        id="direccion"
+        [(ngModel)]="user.direccion"
+        #direccion="ngModel"
+        required
+        minlength="4"
+      />
+    </div>
+    @if (direccion.invalid && (direccion.dirty || direccion.touched)) {
+    <div class="alert">
+      @if (direccion.hasError('required')) {
+      <div>Direccion is required.</div>
+      } @if (direccion.hasError('minlength')) {
+      <div>Direccion must be at least 4 characters long.</div>
+      } @if (direccion.hasError('forbiddenName')) {
+      <div>Direccion cannot be Bob.</div>
+      }
+    </div>
+    }
+
+    <input type="submit" value="Guardar" />
+  </form>
+
+  <p>Datos:</p>
+  <p>DNI - {{ user.dni }}</p>
+  <p>nombre - {{ user.nombre }}</p>
+  <p>apellidos - {{ user.apellidos }}</p>
+  <p>direccion - {{ user.direccion }}</p>
+</div>

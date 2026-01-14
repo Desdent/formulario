@@ -1,1 +1,20 @@
-/* You can add global styles to this file, and also import other style files */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #fdfaf6; /* Color crema muy sutil */
+}
+
+/* 2. Configuramos el contenedor raíz de Angular como un flexbox centrado */
+app-root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%; /* Fundamental para el centrado vertical */
+  width: 100%;
+}
+
+.alert {
+  color: red;
+}

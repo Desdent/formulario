@@ -1,0 +1,92 @@
+/* Importamos fuentes de alta calidad: una Serif para el título y una Sans para el cuerpo */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400&display=swap');
+/* Centrado total en la pantalla */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9f9f9; /* Fondo crema muy claro */
+  font-family: 'Inter', sans-serif;
+}
+
+/* El Contenedor con el borde elegante */
+#formContainer {
+  background-color: #ffffff;
+  padding: 60px 50px;
+  width: 100%;
+  max-width: 400px;
+
+  /* Borde elegante: Una línea fina dorada/bronce */
+  border: 1px solid #c5a059;
+  /* Sombra muy suave para dar profundidad */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+
+  /* Opcional: un segundo borde interno sutil */
+  outline: 1px solid #c5a059;
+  outline-offset: -10px;
+
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  letter-spacing: 4px;
+  color: #1a1a1a;
+  margin-top: 0;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.inputs {
+  margin-bottom: 30px;
+  text-align: left; /* Alinea etiquetas a la izquierda dentro del contenedor centrado */
+}
+
+label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #999;
+  margin-bottom: 5px;
+}
+
+input[type='text'] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 10px 0;
+  font-size: 1rem;
+  background: transparent;
+  outline: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Efecto al escribir: la línea se vuelve dorada */
+input[type='text']:focus {
+  border-bottom: 1px solid #c5a059;
+}
+
+/* Botón Minimalista */
+input[type='submit'] {
+  width: 100%;
+  background-color: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 20px;
+}
+
+input[type='submit']:hover {
+  background-color: #c5a059; /* Cambia a dorado al pasar el ratón */
+}
